@@ -45,7 +45,7 @@ export default function Home() {
         {/* Main Title */}
         <motion.h1 
           variants={item}
-          className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-b from-white to-white/60 px-2"
+          className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 text-white leading-none py-2"
         >
           KingsPrice.com
         </motion.h1>
