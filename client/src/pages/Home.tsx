@@ -45,8 +45,7 @@ export default function Home() {
         {/* Main Title */}
         <motion.h1 
           variants={item}
-          className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 text-white leading-none py-2"
-          style={{ fontFamily: "'Oxanium', sans-serif" }}
+          className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 text-white leading-none py-2 font-sans"
         >
           KingsPrice.com
         </motion.h1>
