@@ -30,7 +30,7 @@
 
 @layer base {
   body {
-    @apply bg-background text-foreground antialiased overflow-hidden selection:bg-white/20 selection:text-white;
+    @apply bg-background text-foreground antialiased selection:bg-white/20 selection:text-white;
     font-family: var(--font-sans);
   }
   

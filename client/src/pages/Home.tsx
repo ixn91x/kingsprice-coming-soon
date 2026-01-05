@@ -28,8 +28,11 @@ export default function Home() {
   };
 
   return (
-    <div className="relative min-h-screen flex flex-col items-center justify-center p-6 text-center select-none">
+    <div className="relative min-h-screen flex flex-col items-center justify-between p-6 text-center select-none">
       <Background />
+
+      {/* Spacer top */}
+      <div className="flex-shrink-0" />
 
       <motion.main 
         variants={container}
@@ -74,7 +77,7 @@ export default function Home() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 2, duration: 1 }}
-        className="absolute bottom-8 left-0 right-0 text-center"
+        className="z-10 pb-4"
       >
         <p className="text-[10px] text-muted-foreground/30 uppercase tracking-widest">
           © {new Date().getFullYear()} KingsPrice.com
